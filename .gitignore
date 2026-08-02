@@ -1,0 +1,18 @@
+# --- Archivos de Configuración Local y Credenciales ---
+.env
+.env.local
+*.env
+
+# --- Binarios Compilados de Go ---
+# Evita subir los ejecutables que genera 'go build'
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+__debug_bin
+bin/
+
+# --- Archivos del Sistema Operativo ---
+.DS_Store
+Thumbs.db
